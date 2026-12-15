@@ -1,5 +1,3 @@
-# Hybrid V3 PanDDA-AltLoc Multi-Template, Two-Pass Series & Ensemble Physics Report — OpenBind Blind Challenge 1 (Zika Virus NS2B–NS3 Protease)
-
 ## 1. Executive Summary
 
 All **400 blinded small-molecule ligands** (`blind_challenge_001` – `blind_challenge_400`) from the OpenBind Blind Challenge 1 dataset were modeled in complex with the heterodimeric **closed-conformation Zika virus (ZIKV) NS2B–NS3 protease** using a 100% open-source, CPU-only **V3 Two-Pass Hybrid Pipeline** combining **196 PanDDA bound-state `altLoc`-paired public crystal templates**, **3D Crippen-O3A pharmacophore overlay**, **4-receptor AutoDock Vina 1.2.7 + Vinardo induced-fit ensemble docking**, **stereo-guarded MMFF94s refinement**, and **Pass-2 (`400 × 400`) intra-challenge chemical series propagation** on an `AMD Ryzen 5 5500U` laptop CPU (no GPU, no proprietary data). Evaluating candidate poses with **PoseBusters (`v0.6.5`)** and selecting the highest-scoring PoseBusters-passing pose per ligand achieved:
