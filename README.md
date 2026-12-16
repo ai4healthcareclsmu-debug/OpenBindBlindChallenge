@@ -1,4 +1,4 @@
-# Hybrid V4.1 Structure Prediction Report — OpenBind Blind Challenge 1 (Zika Virus NS2B–NS3 Protease)
+# Structure Prediction Report — OpenBind Blind Challenge 1
 
 ## 1. Summary
 
